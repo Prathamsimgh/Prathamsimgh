@@ -9,6 +9,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=Prathamsimgh&color=58a6ff&style=flat-square)](https://github.com/Prathamsimgh)
 [![GitHub followers](https://img.shields.io/github/followers/Prathamsimgh?style=flat-square&color=58a6ff&label=Followers)](https://github.com/Prathamsimgh?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratham83)
+[![Algora](https://img.shields.io/badge/Algora-Profile-111827?style=flat-square)](https://algora.io/profile/Prathamsimgh)
 
 </div>
 
@@ -66,6 +67,14 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathamsimgh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages" />
 
 [![Trophies](https://github-profile-trophy.vercel.app/?username=Prathamsimgh&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+### Algora
+
+<div align="center">
+
+<a href="https://algora.io/profile/Prathamsimgh"><img src="https://algora.io/og/user/Prathamsimgh" alt="Pratham Singh on Algora" /></a>
 
 </div>
 
